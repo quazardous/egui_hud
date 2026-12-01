@@ -912,9 +912,9 @@ dependencies = [
 
 [[package]]
 name = "egui-pop"
-version = "0.24.0"
+version = "0.25.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c3fbfc49ce90f091fd28c072bf08b83d52196235b994f134b248c0361b123adc"
+checksum = "dbc2ded68958422e58ac5d0b58dfddfca5a1d5e06a86b6f3c66531b38dbe0952"
 dependencies = [
  "egui",
  "egui-pop-api",
@@ -927,9 +927,9 @@ dependencies = [
 
 [[package]]
 name = "egui-pop-api"
-version = "0.22.0"
+version = "0.23.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "679ea927f47f7f43fbef877de70451e8687bf015126c752e4e60aceae895a9be"
+checksum = "dadda0f7a321c65130c5985a7cedc5ec5d4802bbe4d76c7efa0bda3742245a65"
 dependencies = [
  "bus-contract",
  "bus-contract-crossing",
@@ -953,9 +953,9 @@ dependencies = [
 
 [[package]]
 name = "egui-pop-core"
-version = "0.20.0"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5e8e37de3d8ae015734c0f7bef667567e160e082d49860ca1e4309772ed1c632"
+checksum = "febb2565c13a38b5a70f61a0a30d51be3a262fe7c7770af89b9cb5bd4468f495"
 dependencies = [
  "egui",
  "egui-pop-model",
@@ -987,9 +987,9 @@ dependencies = [
 
 [[package]]
 name = "egui-pop-model"
-version = "0.15.0"
+version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fec7151560681ef729651afe9ad04741b2ee75cb6b3a60900f78ae32c45e39f3"
+checksum = "31f9e5b192a862c9b3f8db190540695fba95e8b43c2fbf9a54bd5b8dd21b1fed"
 dependencies = [
  "idna",
  "log",
@@ -1010,9 +1010,9 @@ dependencies = [
 
 [[package]]
 name = "egui-pop-viewport"
-version = "0.20.0"
+version = "0.21.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c481da80ce124d3537603efe8d4756528bdbe57479607b0e52d9c2de48a280a0"
+checksum = "ec2250dcb3d95fd4b7563b40762f7d569a56c9d9ab0b4501cfc07ed6b861e762"
 dependencies = [
  "egui",
  "egui-pop-core",
@@ -1106,7 +1106,7 @@ dependencies = [
 
 [[package]]
 name = "egui_hud"
-version = "0.18.0"
+version = "0.19.0"
 dependencies = [
  "egui-pop",
  "egui-pop-fit",
